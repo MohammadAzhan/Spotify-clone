@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Listen to your emotions</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li class="brand"><img src="logo.png" alt="Spotify" />Spotify</li>
+        <li>Home</li>
+        <li>About</li>
+      </ul>
+    </nav>
+    <div class="container">
+      <div class="songlist"></div>
+      <h1>Best of NCS - No Copyright Sounds</h1>
+      <div class="songItem">
+        <img src="cover1.jpg" alt="1" />
+        <span>American Venom</span>
+        <span class="songlistplay"
+          ><span class="timestamp"
+            >4:00 <i class="fa-solid fa-play-circle"></i></span
+        ></span>
+      </div>
+      <div class="songBanner"></div>
+    </div>
+    <div class="bottom">
+      <input
+        type="range"
+        name="range"
+        id="myProgressBar"
+        min="0"
+        value="0"
+        max="100"
+      />
+      <div class="icons">
+        <i class="fa-solid fa-3x fa-step-backward"></i>
+        <i class="fa-solid fa-3x fa-play-circle" id="masterplay"></i>
+        <i class="fa-solid fa-3x fa-step-forward"></i>
+      </div>
+      <div class="songInfo">
+        <img src="playing.gif.gif" width="35px" alt="" id="gif" /> American
+        Venom - Aurther Morgen
+      </div>
+    </div>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="script.js"></script>
+  </body>
+</html>
